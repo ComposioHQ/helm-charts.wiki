@@ -391,8 +391,3 @@ For persistent issues:
    - On-call engineer for critical failures
    - Platform team for infrastructure issues
    - Database team for connection problems
-
-## Related Documentation
-
-- [Error Codes Reference](ERROR_CODES.md)
-- [Thermos Service Documentation](apps/thermos/README.md)
