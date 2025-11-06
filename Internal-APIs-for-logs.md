@@ -15,7 +15,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
     "cursor": null,
     "case_sensitive": false,
     "search_params": []
-}'```
+}'
+```
 
 ### 2. Get Logs with Pagination
 ```bash
@@ -27,7 +28,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
     "cursor": 1703123456789,
     "case_sensitive": false,
     "search_params": []
-}'```
+}'
+```
 
 ## Time-Based Filtering
 
@@ -43,7 +45,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
     "from": 1703123456789,
     "to": 1703123756789,
     "search_params": []
-}'```
+}'
+```
 
 ### 4. Get Logs from Specific Date Range
 ```bash
@@ -57,7 +60,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
     "from": 1703000000000,
     "to": 1703086400000,
     "search_params": []
-}'```
+}'
+```
 
 ## Search by Specific Fields
 
@@ -77,7 +81,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "log_abc123def456"
         }
     ]
-}'```
+}'
+```
 
 ### 6. Get Logs by Request ID (in Response)
 ```bash
@@ -95,7 +100,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "req_12345"
         }
     ]
-}'```
+}'
+```
 
 ### 7. Get Logs by App/Provider
 ```bash
@@ -113,7 +119,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "github"
         }
     ]
-}'```
+}'
+```
 
 ### 8. Get Logs by Action Name
 ```bash
@@ -131,7 +138,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "create_issue"
         }
     ]
-}'```
+}'
+```
 
 ### 9. Get Logs by User ID
 ```bash
@@ -149,7 +157,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "user_12345"
         }
     ]
-}'```
+}'
+```
 
 ### 10. Get Logs by Entity ID
 ```bash
@@ -167,7 +176,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "entity_67890"
         }
     ]
-}'```
+}'
+```
 
 ## Status-Based Filtering
 
@@ -186,7 +196,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "operation": "is_successful"
         }
     ]
-}'```
+}'
+```
 
 ### 12. Get Only Failed Executions
 ```bash
@@ -203,7 +214,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "operation": "is_failed"
         }
     ]
-}'```
+}'
+```
 
 ## Complex Filtering
 
@@ -232,7 +244,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "issue"
         }
     ]
-}'```
+}'
+```
 
 ### 14. Search with Different Operations
 ```bash
@@ -255,7 +268,8 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "error"
         }
     ]
-}'```
+}'
+```
 
 ### 15. Case-Sensitive Search
 ```bash
@@ -273,14 +287,16 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/logs' \
             "value": "CreateIssue"
         }
     ]
-}'```
+}'
+```
 
 ## Get Single Log Details
 
 ### 16. Get Detailed Log by ID
 ```bash
 curl --location 'https://<apollo-url>/api/v3/internal/action_execution/log/log_abc123def456' \
---header 'x-api-key: <PROJECT_API_KEY>'```
+--header 'x-api-key: <PROJECT_API_KEY>'
+```
 
 ## Available Search Fields Reference
 
@@ -320,4 +336,3 @@ curl --location 'https://<apollo-url>/api/v3/internal/action_execution/log/log_a
 * Multiple `search_params` are combined with AND logic
 * The API uses POST method, not GET
 * Authentication is required via `x-api-key` header
-```
