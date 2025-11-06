@@ -1,5 +1,7 @@
 ```# Action Execution Logs API - Curl Examples
 
+> **NOTE** Aggregate APIs over logs, for example get all logs, get logs by filter etc. do not return the "request" payload for a tool execution. To fetch details on request payload, call the "Get Logs by Log ID" API, described in Section 5.
+
 ## Basic Usage
 
 ### 1. Get Recent Logs (Default)
